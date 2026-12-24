@@ -1,0 +1,4 @@
+garminconnect>=0.2.25
+fit-tool>=0.9.13
+garmin-fit-sdk>=21.141.0
+requests>=2.31.0
